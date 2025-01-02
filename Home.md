@@ -6,6 +6,6 @@ Le programme permet d'explorer le chemin réseau emprunté par les paquets IP ve
 - -o : Enregistre le résultat dans un fichier
 
 # Vidéo de démonstration
-
+[Lien pour la vidéo de présentation](https://ephec-my.sharepoint.com/:v:/g/personal/he202286_students_ephec_be/EQOyfWBYp-1OvYoucQL4wKYB9_R9ylJ8QR5GcvhsG0WRfw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ACJExm)
 # Utilisation de l'IA
 L'IA m'a aidé en me donnant une base de code que j'ai ensuite modifié pour qu'il réponde à mes propres attentes. L'IA m'a aussi aidé dans la résolution de petits problèmes techniques.
